@@ -1,1 +1,1 @@
-Welcome to the community wiki!
+1. PR file changes 20개 이하
